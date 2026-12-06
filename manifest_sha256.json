@@ -1,0 +1,14 @@
+{
+  ".zenodo.json": "3201be7382cb5808b0dc330b49d93539c63bb0b7aacbc6027399409223f4aac8",
+  "CITATION.cff": "af87c00350c1b2a68ac791ba5379c1c40bce7e21b945135b42be19f0376d0732",
+  "data/dr4_wd_649_rederived_catalog.csv": "5c919fba73bab102af2b72333f5408d07c797245e4a53f1f3837700b7617df4e",
+  "data/dr4_wd_649_summary.json": "2f6ff3c8192e19a361a24b2299f001e77c74e2724594a12abecb7393b62c846d",
+  "data/dr4_wd_top18_gold_crowding_heasarc_audit.csv": "19de16acbc01219ba2abde9dbaea6ab44bbbd6ed4ec4d1fe0a4df7d9fc2fd442",
+  "data/dr4_wd_top18_gold_master.csv": "5fdcd59ff5061ea8951295318c787b520bced0fe40bf1222083608a9e5456492",
+  "figures/fig1_dr4_wd_nss_masses_trap_and_hr.png": "bd88ed7ba57f4a4fe1916da0d0888eb7d4c713e6bb4f6bf782f326c73fc7bc8b",
+  "figures/fig2_wd_compact_mass_eccentricity_and_dark_limits.png": "5c40fddef1db8b82cbd4f267b50712f90bf1cdecdb3e0f668eab0bf09798aa08",
+  "LICENSE": "9c338479c4bfb7c9fe5cdd569fc7e3818925b00e4d4d066cb7931078d49778ae",
+  "README.md": "2a88912e141ff03633700a369146d64b168ec388ab3335accce452842a1a2a11",
+  "scripts/reproduce_as012_metrics.py": "636a6911f66597dc6a931f2ae053cd310eb1b131101bd105947b0cf756fe58a9",
+  "verify_dr4_wd_compact_bundle.py": "14581d4bbf05b83b00865f831619560c7756864f567b58af36e6fd07c6fbe75d"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "The m1 = 0.65 / m2 = NULL Trap in Gaia DR4 nss_masses for White Dwarfs and an All-Sky Cooling-Track Census of 649 Detached White Dwarf Orbits",
+  "upload_type": "dataset",
+  "description": "Reproducible Gaia DR4, Legacy Survey DR10, CatWISE2020, AllWISE, IRSA dust, and HEASARC eRASS1/NVSS/ATNF data bundle and verification suite for Space Dealer study AS-012.",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "white dwarfs",
+    "neutron stars",
+    "black holes",
+    "astrometric binaries",
+    "compact objects",
+    "catalog bias"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-012/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "wall_sec": 35.4,
+  "n_total_m1ref_wd": 649,
+  "n_m2_notnull": 0,
+  "pct_m2_null": 100.0,
+  "n_ruwe_null": 504,
+  "pct_ruwe_null": 77.66,
+  "n_ir_bright_ms_comp": 11,
+  "n_dark_degenerate_all": 628,
+  "n_dark_clean_gold_non_bh": 288,
+  "m1_da_0_quantiles": [
+    0.2,
+    0.315,
+    0.389,
+    0.513,
+    0.855
+  ],
+  "delta_M2_vs_gaia065_quantiles": [
+    -0.095,
+    -0.034,
+    -0.009,
+    0.033,
+    0.278
+  ],
+  "n_suppressed_by_ge_0p20_Msun": 54,
+  "n_inflated_by_ge_0p20_Msun": 1,
+  "ecc_full_dark_pop": {
+    "n_dark_gold_non_bh": 288,
+    "n_heavy_ge_1p25": 12,
+    "n_light_lt_0p85": 269,
+    "med_e_heavy": 0.1128,
+    "med_e_light": 0.1053,
+    "mwu_p_one_sided": 0.1739795633301114,
+    "spearman_rho_e_vs_M2": -0.0314,
+    "spearman_p_e_vs_M2": 0.595497930193538
+  }
+}
