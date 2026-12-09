@@ -8,7 +8,7 @@
   "figures/fig1_dr4_wd_nss_masses_trap_and_hr.png": "bd88ed7ba57f4a4fe1916da0d0888eb7d4c713e6bb4f6bf782f326c73fc7bc8b",
   "figures/fig2_wd_compact_mass_eccentricity_and_dark_limits.png": "5c40fddef1db8b82cbd4f267b50712f90bf1cdecdb3e0f668eab0bf09798aa08",
   "LICENSE": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4",
-  "README.md": "fbfc38960c0f8ab9bb11afe912c686e15ed9c6573f3ed861b5f2fd8e1d10eaa4",
+  "README.md": "7a23fe30faacf8b4a7bba249d4bb8cdb94dbfcffd0b24282d38394d39f9f2a9d",
   "scripts/reproduce_as012_metrics.py": "7bdf00829f4b6a75469ab772ed59dd318937dcb87859b9216bb0b11b5ec70dff",
   "verify_dr4_wd_compact_bundle.py": "cbb71f0ce9f4d723b680390849f5288227600d9021c7065f2365522a55098049"
 }

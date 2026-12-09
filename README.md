@@ -6,6 +6,8 @@
 **Paper:** https://slopdealer.com/research/papers/as-012/  
 **Release Date:** 2026-12-06  
 
+> **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 In Gaia Data Release 4, `gaiadr4.nss_masses` includes `665` white dwarf entries (`m1_ref = 'WD'`), of which `649` correspond to unique orbital solutions in `gaiadr4.nss_two_body_orbit`. Across this entire population, we identify two systematic catalog traps and perform a dust-corrected cooling-track re-derivation of every companion mass:
@@ -20,6 +22,14 @@ In Gaia Data Release 4, `gaiadr4.nss_masses` includes `665` white dwarf entries 
 ```bash
 python verify_dr4_wd_compact_bundle.py
 ```
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 1 object of this study is affected: **1** is now listed as under review because a decisive check failed. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `3431656505612377856` | WD+NS DR4 377856 | **Under Review (Failed Standard Check)** (was Gold Discovery) | The orbit's parallax significance (18.9) is below the published reliability cut for its period (21.0), and the companion mass alone does not separate a neutron star from a massive white dwarf. The star is not in the Gentile Fusillo 2021 white-dwarf catalogue within 2 arcsec, so its white-dwarf identity is not secure (needs P_WD of at least 0.75). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 18.9 against 21.0 needed), so it is a lower-confidence orbit. |
 
 ## Acknowledgements
 
