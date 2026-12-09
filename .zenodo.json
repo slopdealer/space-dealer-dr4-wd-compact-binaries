@@ -1,5 +1,5 @@
 {
-  "title": "The m1 = 0.65 / m2 = NULL Trap in Gaia DR4 nss_masses for White Dwarfs and an All-Sky Cooling-Track Census of 649 Detached White Dwarf Orbits",
+  "title": "Gaia DR4 nss_masses white dwarf reference mass and a cooling-track census of 649 white dwarf astrometric orbits (AS-012)",
   "upload_type": "dataset",
   "description": "Reproducible Gaia DR4, Legacy Survey DR10, CatWISE2020, AllWISE, IRSA dust, and HEASARC eRASS1/NVSS/ATNF data bundle and verification suite for Space Dealer study AS-012.",
   "creators": [

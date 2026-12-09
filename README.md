@@ -1,4 +1,6 @@
-# Space Dealer AS-012: Gaia DR4 White Dwarf `nss_masses` Bias and All-Sky Census of 649 Detached White Dwarf Orbits
+# Gaia DR4 nss_masses white dwarf reference mass and a cooling-track census of 649 white dwarf astrometric orbits (AS-012)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Paper:** https://slopdealer.com/research/papers/as-012/  
@@ -18,3 +20,7 @@ In Gaia Data Release 4, `gaiadr4.nss_masses` includes `665` white dwarf entries 
 ```bash
 python verify_dr4_wd_compact_bundle.py
 ```
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the eROSITA all-sky survey (eRASS1) on the Spectrum-Roentgen-Gamma mission; the WISE and NEOWISE missions, with data from the NASA/IPAC Infrared Science Archive; the DESI Legacy Imaging Surveys; the Sloan Digital Sky Survey; the NVSS, FIRST, VLASS and LoTSS radio surveys; the ATNF pulsar catalogue. Earlier designations and papers for individual objects are credited in the tables and notes above.
