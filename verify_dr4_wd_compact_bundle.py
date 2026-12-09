@@ -60,6 +60,6 @@ for p in list(ROOT.glob("*")) + list(SCR_DIR.glob("*") if (SCR_DIR := ROOT / "sc
                 leaks.append((p.name, pat))
 check("C16_public_hygiene", len(leaks) == 0, f"private/internal leaks={len(leaks)}")
 
-n_pass = sum(1 for _, ok, _ in checks)
+n_pass = sum(1 for _, ok, _ in checks if ok)
 print(f"\nSUMMARY: {n_pass}/{len(checks)} PASS")
 sys.exit(0 if n_pass == len(checks) else 1)
