@@ -8,6 +8,8 @@
 
 > **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `data/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Overview
 
 In Gaia Data Release 4, `gaiadr4.nss_masses` includes `665` white dwarf entries (`m1_ref = 'WD'`), of which `649` correspond to unique orbital solutions in `gaiadr4.nss_two_body_orbit`. Across this entire population, we identify two systematic catalog traps and perform a dust-corrected cooling-track re-derivation of every companion mass:
@@ -30,6 +32,16 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | Gaia DR4 source ID | Name in this study | Status | Note |
 | --- | --- | --- | --- |
 | `3431656505612377856` | WD+NS DR4 377856 | **Under Review (Failed Standard Check)** (was Gold Discovery) | The orbit's parallax significance (18.9) is below the published reliability cut for its period (21.0), and the companion mass alone does not separate a neutron star from a massive white dwarf. The star is not in the Gentile Fusillo 2021 white-dwarf catalogue within 2 arcsec, so its white-dwarf identity is not secure (needs P_WD of at least 0.75). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 18.9 against 21.0 needed), so it is a lower-confidence orbit. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `3431656505612377856` | WD+NS DR4 377856 | Under Review (Failed Standard Check) | Myung (2026, Zenodo doi:10.5281/zenodo.24839818, 4 December 2026) reported the same white dwarf and massive dark-companion candidate before this study was released. |
 
 ## Acknowledgements
 
