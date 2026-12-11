@@ -1,6 +1,6 @@
 {
-  ".zenodo.json": "701e26ceca54e45a2a0c07553338d831df5f01bd5c4663949e6ea5f734fcf862",
-  "CITATION.cff": "78be7bcf1f61dfc2e2f86a3e95f2c17c21f117e009a33257c2a6f138dcb5edcc",
+  ".zenodo.json": "0e51abee28d56f9ef91235028f19cf77c2de09fa33c7cc4921ef9c010ec865f6",
+  "CITATION.cff": "795642c58731725c2e5a1fb9e166126fdbc2f90311fe7f599c5c263d7fecbd17",
   "data/dr4_wd_649_rederived_catalog.csv": "5c919fba73bab102af2b72333f5408d07c797245e4a53f1f3837700b7617df4e",
   "data/dr4_wd_649_summary.json": "2f6ff3c8192e19a361a24b2299f001e77c74e2724594a12abecb7393b62c846d",
   "data/dr4_wd_top18_gold_crowding_heasarc_audit.csv": "19de16acbc01219ba2abde9dbaea6ab44bbbd6ed4ec4d1fe0a4df7d9fc2fd442",
@@ -10,5 +10,6 @@
   "LICENSE": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4",
   "README.md": "9710044637da71518ea0ccae8fcee05efeb0c61c988439d538330522e4f44a1b",
   "scripts/reproduce_as012_metrics.py": "7bdf00829f4b6a75469ab772ed59dd318937dcb87859b9216bb0b11b5ec70dff",
-  "verify_dr4_wd_compact_bundle.py": "cbb71f0ce9f4d723b680390849f5288227600d9021c7065f2365522a55098049"
+  "verify_dr4_wd_compact_bundle.py": "cbb71f0ce9f4d723b680390849f5288227600d9021c7065f2365522a55098049",
+  "data/catalogue_audit_20261211.csv": "af1ac993a1c36169964760b1cd454f67f7794c8daa6616ff57ca343a94b3e944"
 }
